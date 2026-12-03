@@ -1,17 +1,16 @@
-# firstproject
+# Calculator, Compass, Grocery and To-Do Apps
 
-A new Flutter project.
+Flutter apps built by Fathima Rinosa M.
 
-## Getting Started
+## Apps
+- Calculator App: basic arithmetic, percentage, backspace and history
+- Compass App: shows the direction in real time using the phone's sensor
+- Fresh Mart (Grocery App): categories, product details, cart and checkout
+- To-Do List App: add, complete and delete tasks
 
-This project is a starting point for a Flutter application.
+## Tech
+Flutter, Dart
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run locally
+flutter pub get
+flutter run
